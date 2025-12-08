@@ -6,7 +6,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket         = "84s-remote-statefile2"
+    bucket         = "daws84s-remote-state"
     key            = "vpc-test"
     region         = "us-east-1"
     encrypt        = true
